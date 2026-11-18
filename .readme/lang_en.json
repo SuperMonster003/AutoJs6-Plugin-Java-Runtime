@@ -84,5 +84,55 @@
   "text_link_samples": "Samples directory",
   "text_link_roadmap": "Project roadmap (with per-milestone verification records)",
   "text_link_third_party": "Third-party notices",
-  "p_icon_artwork": "The [original artwork]({{ icon_source_url }}) was supplied by the maintainer. `.icons/recipe.json` records later adjustments; use `python .python/generate_icon_studio.py --check` to verify the recipe and resources."
+  "p_icon_artwork": "The [original artwork]({{ icon_source_url }}) was supplied by the maintainer. `.icons/recipe.json` records later adjustments; use `python .python/generate_icon_studio.py --check` to verify the recipe and resources.",
+  "instruction_p_what": "Java Runtime lets AutoJs6 run Java source code directly: when you run a `.java` file in AutoJs6, this plugin compiles it with the built-in ECJ {{ ecj_version }} compiler (Java {{ java_language_level }}) and D8 {{ d8_version }}, then runs it in this plugin's separate process. Through the `context` that the entry method receives, the script uses AutoJs6 features such as the console, toasts, app launching and the clipboard.",
+  "instruction_h3_start": "Getting started",
+  "instruction_start_steps": [
+    "Make sure this plugin is enabled in the AutoJs6 Plugin Center.",
+    "Create a `.java` file in AutoJs6 (any file name works) and write an entry class `Main` that implements `AutoJsJvmEntry`; see the example below.",
+    "Run the file as usual: AutoJs6 picks this plugin automatically to compile and run it, and the output appears in the AutoJs6 console."
+  ],
+  "instruction_h3_features": "Main features",
+  "instruction_features": [
+    "**No computer needed**: the compiler runs on the phone, so no JDK, Android Studio or other tools are required.",
+    "**Separate process**: compilation and execution happen in this plugin's process, which exits after each run; errors do not affect AutoJs6 or other scripts.",
+    "**AutoJs6 features**: `context` provides console output, toasts, sleeping that the stop action can interrupt, app launching, clipboard reading and writing, and script arguments.",
+    "**Compile cache**: when the source has not changed, running it again reuses the previous compile result.",
+    "**Error locations**: compile errors are listed one by one in the console with the file name, line and column.",
+    "**Newer library methods**: `java.time` and some newer Stream methods also work on Android 7.0; methods the device does not support are reported at compile time instead of failing at run time."
+  ],
+  "instruction_h3_script": "Using it in scripts",
+  "instruction_p_script": "The entry class must be a public class that implements `AutoJsJvmEntry` and has a public no-argument constructor; its name is `Main` by default:",
+  "instruction_p_script_anonymous": "This plugin compiles Java 8 and does not support lambdas or method references, so use anonymous classes instead. The snippet below goes inside the `run` method, and the file needs `import java.util.*;` at the top:",
+  "instruction_script_notes": [
+    "`run` can return `null`, a boolean, a number, a string, a `Map` with string keys, a list or an array; other objects cannot be returned.",
+    "Each run (compilation included) lasts at most 30 seconds by default. When the script is stopped, `sleep` is interrupted at once; long loops can call `context.throwIfCancellationRequested()` so that the script ends promptly.",
+    "Only the Java 8 standard library, the Android 7.0 (API 24) system APIs and `context` are available; Maven dependencies and other JARs cannot be used."
+  ],
+  "instruction_h3_requirements": "Requirements",
+  "instruction_requirements": [
+    "Android 7.0 or later and AutoJs6 6.8.0 or later.",
+    "AutoJs6 and this plugin must be signed with the same signature.",
+    "This plugin needs no extra permission."
+  ],
+  "instruction_h3_faq": "FAQ",
+  "instruction_faq": [
+    {
+      "q": "Compile errors about lambdas or method references",
+      "a": "Lambdas (`x -> ...`) and method references (`Foo::bar`) are not supported at run time. Rewrite them as anonymous classes, as in the example above."
+    },
+    {
+      "q": "The run reports `JVM_SOURCE_PROVIDER_BUSY`",
+      "a": "This plugin runs only one Java script at a time. Wait for the previous script to finish, or stop it in AutoJs6 first, then run again."
+    },
+    {
+      "q": "The run reports `JVM_SOURCE_TIMEOUT`",
+      "a": "The run went over its time limit (30 seconds by default, compilation included). Shorten each run, for example by splitting a large task into several runs."
+    },
+    {
+      "q": "The run reports `JVM_SOURCE_PROVIDER_DISABLED` or `JVM_SOURCE_PROVIDER_UNTRUSTED`",
+      "a": "The first means this plugin is turned off in the Plugin Center; enable it again. The second means this plugin and AutoJs6 have different signatures; make sure both come from the same release source."
+    }
+  ],
+  "instruction_p_more": "See [AutoJs6 documentation > Java Runtime]({{ docs_autojs6_url }}/#/javaRuntime) for every method of `context`, and the [project homepage]({{ repo_url }}) for more information."
 }
