@@ -23,7 +23,7 @@
   "quick_start_install_title": "Install",
   "quick_start_install": "Download the APK from [Releases]({{ repo_url }}/releases) and install it, or build locally as described in the Build section below. Note: the plugin must be signed with the same certificate as AutoJs6, and the AutoJs6 host version code must be at least {{ host_min_version_code }}.",
   "quick_start_enable_title": "Enable",
-  "quick_start_enable": "Running JVM source is currently an experimental AutoJs6 feature: enable the experiment switch in the host, then explicitly select this plugin as the compiler component for the Java language. If either step is missing, running reports the stable error codes `JVM_SOURCE_EXPERIMENT_DISABLED` or `JVM_SOURCE_PROVIDER_NOT_SELECTED` respectively; if several Java compiler components are enabled at once, AutoJs6 also asks for an explicit selection first.",
+  "quick_start_enable": "No switch or manual selection is needed: when AutoJs6 runs a `.java` file and only one usable Java compiler component is installed (this plugin), it is selected automatically. With several usable Java compiler components installed, none is selected automatically and running reports the error code `JVM_SOURCE_PROVIDER_NOT_SELECTED`; keep only this plugin to resolve it.",
   "quick_start_run_title": "Run",
   "quick_start_run": "Create a `.java` file in the AutoJs6 editor, write an entry class implementing the `AutoJsJvmEntry` interface, and tap run (see the Usage Example below). The physical file name is arbitrary; the entry simple name defaults to `Main`, and script callers may select another ASCII simple name through the explicit-entry API. The `package` declaration is optional — any legal ASCII package works.",
   "quick_start_debug_title": "Troubleshoot",

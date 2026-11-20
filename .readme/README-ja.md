@@ -71,7 +71,7 @@ AutoJs6 Java Runtime プラグインを使うと, AutoJs6 で Java ソースコ�
 ******
 
 - **インストール** — [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/releases) から APK をダウンロードしてインストールするか, 下記「ビルド」節に従ってローカルビルドします. 注意: プラグインは AutoJs6 と同一証明書で署名されている必要があり, ホスト AutoJs6 のバージョンコードは 5281 以上が必要です.
-- **有効化** — JVM ソース実行は現在 AutoJs6 の実験的機能です: ホストで実験スイッチを有効にし, Java 言語のコンパイラコンポーネントとして本プラグインを明示的に選択してください. 未設定の場合, 実行時にそれぞれ安定エラーコード `JVM_SOURCE_EXPERIMENT_DISABLED` / `JVM_SOURCE_PROVIDER_NOT_SELECTED` が表示されます. 複数の Java コンパイラコンポーネントが同時に有効な場合も, AutoJs6 は先に明示的な選択を求めます.
+- **有効化** — スイッチの有効化や手動での選択は不要です: AutoJs6 が `.java` ファイルを実行するとき, 利用可能な Java コンパイラコンポーネントが 1 つ (本プラグイン) だけインストールされていれば自動的に選択されます. 利用可能な Java コンパイラコンポーネントが複数インストールされている場合は自動選択されず, 実行時にエラーコード `JVM_SOURCE_PROVIDER_NOT_SELECTED` が表示されます. 本プラグインだけを残せば解消します.
 - **実行** — AutoJs6 エディタで `.java` ファイルを新規作成し, `AutoJsJvmEntry` インターフェースを実装したエントリクラスを書いて実行をタップします (下記の使用例参照). 物理ファイル名は自由です. エントリの単純名は既定で `Main` ですが, スクリプト呼び出し側は明示エントリ API で別の ASCII 単純名を指定できます. `package` 宣言は省略可能で, 合法な ASCII パッケージも使えます.
 - **トラブルシューティング** — コンパイル失敗時はコンソールに ECJ 診断が安全なファイル名と行/列位置付きで表示され, 複数エラーは一件ずつ転送されます. 実行時の失敗は安定エラーコードと失敗フェーズ (`SOURCE_TOO_LARGE`, `TIMEOUT`, `BUSY` など) を表示し, ランタイム例外はサニタイズ済みクラス名とソース行のみを表示します. 各サンプルの期待出力は [サンプルガイド](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/blob/main/samples/README.zh-CN.md) を, エラーコードの完全な一覧は [Java Context API ガイド](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/blob/main/docs/context-api.zh-CN.md) を参照してください.
 

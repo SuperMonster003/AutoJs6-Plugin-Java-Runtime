@@ -71,7 +71,7 @@ AutoJs6 Java Runtime 插件讓 AutoJs6 可以直接編譯並執行 Java 原始�
 ******
 
 - **怎麼裝** — 從 [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/releases) 下載 APK 並安裝, 或按下方「建置」小節本地建置. 注意: 插件必須與 AutoJs6 使用相同憑證簽章; 宿主 AutoJs6 版本號需不低於 5281.
-- **怎麼啟用** — JVM 原始碼執行目前是 AutoJs6 的實驗性功能: 需在宿主中開啟該實驗開關, 並為 Java 語言明確選擇本插件作為編譯元件. 未開啟或未選擇時, 執行會分別提示穩定錯誤碼 `JVM_SOURCE_EXPERIMENT_DISABLED` 與 `JVM_SOURCE_PROVIDER_NOT_SELECTED`; 若同時啟用了多個 Java 編譯元件, AutoJs6 也會要求先明確選擇其一.
+- **怎麼啟用** — 無需開啟開關或手動選擇: AutoJs6 執行 `.java` 檔案時, 若只安裝了一個可用的 Java 編譯元件 (即本插件), 會自動選用它. 同時安裝了多個可用的 Java 編譯元件時不會自動選擇, 執行會提示錯誤碼 `JVM_SOURCE_PROVIDER_NOT_SELECTED`, 只保留本插件即可.
 - **怎麼跑** — 在 AutoJs6 編輯器中新建 `.java` 檔案, 編寫一個實作 `AutoJsJvmEntry` 介面的進入點類別後點擊執行 (見下方「使用範例」). 實體檔案名可以任意; 進入點類別簡名預設為 `Main`, 指令碼呼叫方也可透過明確進入點 API 指定其他 ASCII 簡名. 可以省略 `package`, 也可以使用合法的 ASCII 套件名.
 - **出錯了看哪裡** — 編譯失敗時主控台會顯示 ECJ 診斷與安全的檔案名/行列位置, 多個錯誤會逐條回傳; 執行失敗給出穩定錯誤碼與失敗階段 (如 `SOURCE_TOO_LARGE`、`TIMEOUT`、`BUSY`), 執行時例外只顯示脫敏類別名與原始碼行. 各範例的預期輸出與講解見 [範例指南](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/blob/main/samples/README.zh-CN.md), 完整錯誤碼表見 [Java Context API 文件](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/blob/main/docs/context-api.zh-CN.md).
 

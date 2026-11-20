@@ -23,7 +23,7 @@
   "quick_start_install_title": "インストール",
   "quick_start_install": "[Releases]({{ repo_url }}/releases) から APK をダウンロードしてインストールするか, 下記「ビルド」節に従ってローカルビルドします. 注意: プラグインは AutoJs6 と同一証明書で署名されている必要があり, ホスト AutoJs6 のバージョンコードは {{ host_min_version_code }} 以上が必要です.",
   "quick_start_enable_title": "有効化",
-  "quick_start_enable": "JVM ソース実行は現在 AutoJs6 の実験的機能です: ホストで実験スイッチを有効にし, Java 言語のコンパイラコンポーネントとして本プラグインを明示的に選択してください. 未設定の場合, 実行時にそれぞれ安定エラーコード `JVM_SOURCE_EXPERIMENT_DISABLED` / `JVM_SOURCE_PROVIDER_NOT_SELECTED` が表示されます. 複数の Java コンパイラコンポーネントが同時に有効な場合も, AutoJs6 は先に明示的な選択を求めます.",
+  "quick_start_enable": "スイッチの有効化や手動での選択は不要です: AutoJs6 が `.java` ファイルを実行するとき, 利用可能な Java コンパイラコンポーネントが 1 つ (本プラグイン) だけインストールされていれば自動的に選択されます. 利用可能な Java コンパイラコンポーネントが複数インストールされている場合は自動選択されず, 実行時にエラーコード `JVM_SOURCE_PROVIDER_NOT_SELECTED` が表示されます. 本プラグインだけを残せば解消します.",
   "quick_start_run_title": "実行",
   "quick_start_run": "AutoJs6 エディタで `.java` ファイルを新規作成し, `AutoJsJvmEntry` インターフェースを実装したエントリクラスを書いて実行をタップします (下記の使用例参照). 物理ファイル名は自由です. エントリの単純名は既定で `Main` ですが, スクリプト呼び出し側は明示エントリ API で別の ASCII 単純名を指定できます. `package` 宣言は省略可能で, 合法な ASCII パッケージも使えます.",
   "quick_start_debug_title": "トラブルシューティング",

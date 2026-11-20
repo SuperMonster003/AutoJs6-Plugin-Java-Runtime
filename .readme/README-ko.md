@@ -71,7 +71,7 @@ AutoJs6 Java Runtime 플러그인을 사용하면 AutoJs6에서 Java 소스 코�
 ******
 
 - **설치** — [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/releases)에서 APK를 내려받아 설치하거나, 아래 「빌드」 절에 따라 로컬 빌드합니다. 주의: 플러그인은 AutoJs6와 동일한 인증서로 서명되어야 하며, 호스트 AutoJs6 버전 코드는 5281 이상이어야 합니다.
-- **활성화** — JVM 소스 실행은 현재 AutoJs6의 실험적 기능입니다: 호스트에서 실험 스위치를 켜고, Java 언어의 컴파일러 구성 요소로 이 플러그인을 명시적으로 선택하세요. 설정이 없으면 실행 시 각각 안정 오류 코드 `JVM_SOURCE_EXPERIMENT_DISABLED` / `JVM_SOURCE_PROVIDER_NOT_SELECTED`가 표시됩니다. 여러 Java 컴파일러 구성 요소가 동시에 활성화된 경우에도 AutoJs6는 먼저 명시적 선택을 요구합니다.
+- **활성화** — 스위치를 켜거나 직접 선택할 필요가 없습니다: AutoJs6가 `.java` 파일을 실행할 때 사용 가능한 Java 컴파일러 구성 요소가 하나 (이 플러그인)만 설치되어 있으면 자동으로 선택됩니다. 사용 가능한 Java 컴파일러 구성 요소가 여러 개 설치되어 있으면 자동으로 선택되지 않으며 실행 시 오류 코드 `JVM_SOURCE_PROVIDER_NOT_SELECTED`가 표시됩니다. 이 플러그인만 남겨 두면 해결됩니다.
 - **실행** — AutoJs6 에디터에서 `.java` 파일을 새로 만들고, `AutoJsJvmEntry` 인터페이스를 구현한 진입 클래스를 작성한 뒤 실행을 누릅니다 (아래 사용 예시 참조). 물리적 파일 이름은 자유입니다. 진입 단순명은 기본적으로 `Main`이며, 스크립트 호출자는 명시적 진입 API로 다른 ASCII 단순명을 지정할 수 있습니다. `package` 선언은 생략할 수 있고, 합법적인 ASCII 패키지도 사용할 수 있습니다.
 - **문제 해결** — 컴파일 실패 시 콘솔에 ECJ 진단이 안전한 파일 이름과 행/열 위치와 함께 표시되며, 여러 오류는 한 건씩 전달됩니다. 실행 실패는 안정 오류 코드와 실패 단계 (`SOURCE_TOO_LARGE`, `TIMEOUT`, `BUSY` 등)를 표시하고, 런타임 예외는 정제된 클래스 이름과 소스 행만 표시합니다. 각 샘플의 기대 출력은 [샘플 가이드](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/blob/main/samples/README.zh-CN.md)를, 오류 코드 전체 표는 [Java Context API 가이드](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/blob/main/docs/context-api.zh-CN.md)를 참조하세요.
 
