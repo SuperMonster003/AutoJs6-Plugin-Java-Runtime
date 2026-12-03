@@ -1,5 +1,7 @@
 # Roadmap — AutoJs6 Java Runtime Plugin
 
+> 本项目已于 2026-12 停止维护, 以下未勾选的条目没有实施.
+
 > 基于 `0.3.0-m5` (VERSION_BUILD=3, Protocol 1.1, Entry API 2) 现状制定, 探查日期 2026-08-24。
 > 当前形态 = R1 能力 profile + R2 落盘规则 + R3 缓存/观测 + R4 多 DEX 工件 + M5 能力集。
 >
@@ -384,6 +386,8 @@
   - 插件名称/描述当前仅 en + zh-rCN, 按 README 语言清单同源扩展, lint 无 MissingTranslation。
 
 ## M12 — 能力候选方向 (未排期, 按宿主与工具链节奏择机启动)
+
+> 本项目已于 2026-12 停止维护, 以下内容没有实施.
 
 > 以下条目启动前保持不承诺、不虚假声明; 发布面继续锁定 Protocol 1.6 / Entry API 4。每项新桥接
 > 能力必须过「安全四件套」: 默认拒绝 / 双侧硬编码白名单 / payload 上限 / 脱敏。
