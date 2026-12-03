@@ -161,7 +161,7 @@ public final class Main implements AutoJsJvmEntry {
 
 # v0.8.5
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Улучшение` В центр плагинов добавлена инструкция из пяти частей: начало работы, основные возможности, использование в скриптах, требования и частые вопросы
 * `Улучшение` Ссылки на autojs6.com заменены адресами на GitHub (срок регистрации домена истекает в марте 2027 года)
@@ -203,7 +203,7 @@ Release-сборка:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-Параметры сборки централизованы в `version.properties`: текущая версия 0.8.5 (build 87), minSdk 24, targetSdk 37. Перед коммитом запускайте скрипты контроля `scripts/verify.ps1` / `scripts/verify.sh` (юнит-тесты Debug/Release + lint + debug-APK, полностью офлайн).
+Параметры сборки централизованы в `version.properties`: текущая версия 0.8.5 (build 88), minSdk 24, targetSdk 37. Перед коммитом запускайте скрипты контроля `scripts/verify.ps1` / `scripts/verify.sh` (юнит-тесты Debug/Release + lint + debug-APK, полностью офлайн).
 
 Release/debug APK должны быть подписаны тем же сертификатом, что и AutoJs6, чтобы хост их принял; локальные материалы подписи находятся в игнорируемых системой контроля версий `sign.properties` и `app/sm003.jks`.
 

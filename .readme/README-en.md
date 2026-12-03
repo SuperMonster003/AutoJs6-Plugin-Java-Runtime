@@ -161,7 +161,7 @@ The plugin is designed deny-by-default; the following restrictions are always in
 
 # v0.8.5
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Improvement` Added instructions shown in Plugin Center in five parts: getting started, main features, using it in scripts, requirements and FAQ
 * `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
@@ -203,7 +203,7 @@ Release build:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-Build parameters are centralized in `version.properties`: current version 0.8.5 (build 87), minSdk 24, targetSdk 37. Before committing, run the one-shot gate scripts `scripts/verify.ps1` / `scripts/verify.sh` (Debug/Release unit tests + lint + debug APK, fully offline).
+Build parameters are centralized in `version.properties`: current version 0.8.5 (build 88), minSdk 24, targetSdk 37. Before committing, run the one-shot gate scripts `scripts/verify.ps1` / `scripts/verify.sh` (Debug/Release unit tests + lint + debug APK, fully offline).
 
 Release/debug APKs must be signed with the same certificate as AutoJs6 to be accepted by the host; local signing material lives in the version-control-ignored `sign.properties` and `app/sm003.jks`.
 

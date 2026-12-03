@@ -161,7 +161,7 @@ public final class Main implements AutoJsJvmEntry {
 
 # v0.8.5
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `优化` 插件中心中新增使用说明, 分为开始使用, 主要功能, 在脚本中使用, 运行要求与常见问题五部分
 * `优化` 指向 autojs6.com 的链接改为 GitHub 上的地址 (该域名将于 2027 年 3 月到期)
@@ -203,7 +203,7 @@ Release 构建:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-构建参数集中于 `version.properties`: 当前版本 0.8.5 (build 87), minSdk 24, targetSdk 37. 提交前完整门禁可运行一键脚本 `scripts/verify.ps1` / `scripts/verify.sh` (Debug/Release 单测 + Lint + Debug APK, 全程离线).
+构建参数集中于 `version.properties`: 当前版本 0.8.5 (build 88), minSdk 24, targetSdk 37. 提交前完整门禁可运行一键脚本 `scripts/verify.ps1` / `scripts/verify.sh` (Debug/Release 单测 + Lint + Debug APK, 全程离线).
 
 Release/debug APK 必须与 AutoJs6 同证书签名才能被宿主接受; 本地签名材料位于被版本控制忽略的 `sign.properties` 与 `app/sm003.jks`.
 
