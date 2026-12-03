@@ -159,6 +159,13 @@ public final class Main implements AutoJsJvmEntry {
 
 ******
 
+# v0.8.5
+
+###### 2026/12/03
+
+* `تحسين` إضافة تعليمات الاستخدام إلى مركز الإضافات في خمسة أقسام: البدء, والميزات الرئيسية, والاستخدام في السكربتات, والمتطلبات, والأسئلة الشائعة
+* `تحسين` استبدال الروابط التي تشير إلى autojs6.com بعناوينها على GitHub (ينتهي النطاق في مارس 2027)
+
 # v0.8.4
 
 ###### 2026/10/05
@@ -173,12 +180,6 @@ public final class Main implements AutoJsJvmEntry {
 
 * `إصلاح` لم يعد تنظيف الموارد وخروج worker المتزامنان ينهيان الجلسة نفسها مرتين أو يرسلان الاستدعاء الختامي قبل جاهزية ملاحظات التنفيذ, مما يمنع انتهاء مهلة المضيف بشكل متقطع
 * `إصلاح` تحذيرات قراءة SDK XML v4 مع AGP 9.1 وتشغيل فحص محاذاة مكتبات APK الأصلية خطأ عند تجميع اختبارات JVM, باستخدام إضافات البناء المشتركة 1.8.3
-
-# v0.8.2
-
-###### 2026/09/15
-
-* `تحسين` رفع compileSdk و targetSdk إلى 37 (Android 17)؛ لا يعتمد سلوك المكون الإضافي على الهدف الجديد
 
 ##### لمزيد من سجل الإصدارات، انظر
 
@@ -202,7 +203,7 @@ public final class Main implements AutoJsJvmEntry {
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-تتركز معاملات البناء في `version.properties`: الإصدار الحالي 0.8.4-m9 (build 64)، minSdk 24، targetSdk 37. قبل الالتزام شغّل سكربتي البوابة `scripts/verify.ps1` / `scripts/verify.sh` (اختبارات وحدة Debug/Release + lint + APK بنسخة debug، وكل ذلك دون اتصال).
+تتركز معاملات البناء في `version.properties`: الإصدار الحالي 0.8.5 (build 87)، minSdk 24، targetSdk 37. قبل الالتزام شغّل سكربتي البوابة `scripts/verify.ps1` / `scripts/verify.sh` (اختبارات وحدة Debug/Release + lint + APK بنسخة debug، وكل ذلك دون اتصال).
 
 يجب توقيع APK بنسختي release/debug بنفس شهادة AutoJs6 ليقبلها المضيف؛ وتوجد مواد التوقيع المحلية في `sign.properties` و `app/sm003.jks` المتجاهلين من نظام التحكم بالإصدارات.
 

@@ -159,6 +159,13 @@ public final class Main implements AutoJsJvmEntry {
 
 ******
 
+# v0.8.5
+
+###### 2026/12/03
+
+* `改善` プラグインセンターに使い方の説明を追加 (はじめに, 主な機能, スクリプトでの使い方, 動作要件, よくある質問の 5 部構成)
+* `改善` autojs6.com へのリンクを GitHub 上のアドレスに変更 (このドメインは 2027 年 3 月で期限切れ)
+
 # v0.8.4
 
 ###### 2026/10/05
@@ -173,12 +180,6 @@ public final class Main implements AutoJsJvmEntry {
 
 * `修正` リソースの解放と worker の終了が同時に発生しても同一セッションの終了処理を重複させず, 実行観測の準備前に終了コールバックを送信することによるホストの断続的なタイムアウトを防止
 * `修正` 共有ビルドプラグイン 1.8.3 により, AGP 9.1 での SDK XML v4 解析警告と, JVM 単体テストの組み立て時に APK ネイティブライブラリのアラインメント検証が誤って実行される問題
-
-# v0.8.2
-
-###### 2026/09/15
-
-* `改善` compileSdk と targetSdk を 37 (Android 17) に引き上げ, プラグインの動作は新しいターゲットの影響を受けない
 
 ##### さらに詳しい履歴はこちら
 
@@ -202,7 +203,7 @@ Release ビルド:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-ビルドパラメータは `version.properties` に集約: 現在のバージョン 0.8.4-m9 (build 64), minSdk 24, targetSdk 37. コミット前の完全ゲートはワンショットスクリプト `scripts/verify.ps1` / `scripts/verify.sh` で実行できます (Debug/Release 単体テスト + Lint + Debug APK, 全てオフライン).
+ビルドパラメータは `version.properties` に集約: 現在のバージョン 0.8.5 (build 87), minSdk 24, targetSdk 37. コミット前の完全ゲートはワンショットスクリプト `scripts/verify.ps1` / `scripts/verify.sh` で実行できます (Debug/Release 単体テスト + Lint + Debug APK, 全てオフライン).
 
 Release/debug APK はホストに受け入れられるために AutoJs6 と同一証明書での署名が必須です. ローカル署名素材はバージョン管理対象外の `sign.properties` と `app/sm003.jks` にあります.
 

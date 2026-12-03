@@ -159,6 +159,13 @@ El plugin está diseñado con denegación por defecto; las siguientes restriccio
 
 ******
 
+# v0.8.5
+
+###### 2026/12/03
+
+* `Mejora` Se añadieron instrucciones al Centro de plugins en cinco partes: primeros pasos, funciones principales, uso en scripts, requisitos y preguntas frecuentes
+* `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
+
 # v0.8.4
 
 ###### 2026/10/05
@@ -173,12 +180,6 @@ El plugin está diseñado con denegación por defecto; las siguientes restriccio
 
 * `Corrección` La limpieza de recursos y la salida del worker simultáneas ya no finalizan dos veces la misma sesión ni envían la respuesta final antes de preparar las observaciones, evitando tiempos de espera intermitentes en el host
 * `Corrección` Advertencias de lectura de SDK XML v4 con AGP 9.1 y comprobaciones de alineación nativa de APK activadas por error al ensamblar pruebas unitarias JVM, mediante los plugins de compilación compartidos 1.8.3
-
-# v0.8.2
-
-###### 2026/09/15
-
-* `Mejora` compileSdk y targetSdk suben a 37 (Android 17); el comportamiento del plugin no depende del nuevo objetivo
 
 ##### Para más historial, consulte
 
@@ -202,7 +203,7 @@ Build release:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-Los parámetros de build se centralizan en `version.properties`: versión actual 0.8.4-m9 (build 64), minSdk 24, targetSdk 37. Antes de confirmar cambios, ejecute los scripts de control `scripts/verify.ps1` / `scripts/verify.sh` (pruebas unitarias Debug/Release + lint + APK debug, todo sin conexión).
+Los parámetros de build se centralizan en `version.properties`: versión actual 0.8.5 (build 87), minSdk 24, targetSdk 37. Antes de confirmar cambios, ejecute los scripts de control `scripts/verify.ps1` / `scripts/verify.sh` (pruebas unitarias Debug/Release + lint + APK debug, todo sin conexión).
 
 Los APK release/debug deben firmarse con el mismo certificado que AutoJs6 para que el host los acepte; el material de firma local reside en `sign.properties` y `app/sm003.jks`, ignorados por el control de versiones.
 

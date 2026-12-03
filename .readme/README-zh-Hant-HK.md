@@ -159,6 +159,13 @@ public final class Main implements AutoJsJvmEntry {
 
 ******
 
+# v0.8.5
+
+###### 2026/12/03
+
+* `優化` 插件中心中新增使用說明, 分為開始使用, 主要功能, 在腳本中使用, 運行要求與常見問題五部分
+* `優化` 指向 autojs6.com 的連結改為 GitHub 上的地址 (該域名將於 2027 年 3 月到期)
+
 # v0.8.4
 
 ###### 2026/10/05
@@ -173,12 +180,6 @@ public final class Main implements AutoJsJvmEntry {
 
 * `修復` 資源清理與 worker 結束並行時不再重複完成同一工作階段, 避免執行觀測尚未就緒便傳送結束回呼而導致宿主間歇性逾時
 * `修復` AGP 9.1 構建時的 SDK XML v4 解析警告及 JVM 單元測試組裝任務誤觸發 APK 原生程式庫對齊檢查的問題 (共用構建外掛 1.8.3)
-
-# v0.8.2
-
-###### 2026/09/15
-
-* `優化` 將 compileSdk 與 targetSdk 提升到 37 (Android 17), 插件行為不受新目標版本影響
 
 ##### 更多發行歷史可參閱
 
@@ -202,7 +203,7 @@ Release 構建:
 .\gradlew.bat :app:assembleRelease --offline
 ```
 
-構建參數集中於 `version.properties`: 目前版本 0.8.4-m9 (build 64), minSdk 24, targetSdk 37. 提交前完整門禁可運行一鍵腳本 `scripts/verify.ps1` / `scripts/verify.sh` (Debug/Release 單測 + Lint + Debug APK, 全程離線).
+構建參數集中於 `version.properties`: 目前版本 0.8.5 (build 87), minSdk 24, targetSdk 37. 提交前完整門禁可運行一鍵腳本 `scripts/verify.ps1` / `scripts/verify.sh` (Debug/Release 單測 + Lint + Debug APK, 全程離線).
 
 Release/debug APK 必須與 AutoJs6 同證書簽名才能被宿主接受; 本地簽名材料位於被版本控制忽略的 `sign.properties` 與 `app/sm003.jks`.
 
