@@ -75,4 +75,4 @@ context.console().log(names.toString());
 
 Первый код означает, что плагин выключен в Центре плагинов; включите его снова. Второй означает, что у плагина и AutoJs6 разные подписи; убедитесь, что оба получены из одного источника выпуска.
 
-Все методы `context` описаны в [документации AutoJs6 > Java Runtime](https://docs.autojs6.com/#/javaRuntime), другие сведения есть на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).
+Все методы `context` описаны в [документации AutoJs6 > Java Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/javaRuntime), другие сведения есть на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).

@@ -75,4 +75,4 @@ La ejecución superó su límite de tiempo (30 segundos de forma predeterminada,
 
 El primero significa que este plugin está desactivado en el Centro de plugins: actívelo de nuevo. El segundo significa que este plugin y AutoJs6 tienen firmas distintas: asegúrese de que ambos procedan de la misma fuente de publicación.
 
-Todos los métodos de `context` están en [Documentación de AutoJs6 > Java Runtime](https://docs.autojs6.com/#/javaRuntime); más información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).
+Todos los métodos de `context` están en [Documentación de AutoJs6 > Java Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/javaRuntime); más información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).

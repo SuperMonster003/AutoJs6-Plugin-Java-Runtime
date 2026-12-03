@@ -75,4 +75,4 @@ L'exécution a dépassé son délai (30 secondes par défaut, compilation compri
 
 Le premier code indique que ce plugin est désactivé dans le Centre des plugins: réactivez-le. Le second indique que ce plugin et AutoJs6 n'ont pas la même signature: vérifiez qu'ils proviennent de la même source de publication.
 
-Toutes les méthodes de `context` sont décrites dans [Documentation d'AutoJs6 > Java Runtime](https://docs.autojs6.com/#/javaRuntime); pour plus d'informations, voir la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).
+Toutes les méthodes de `context` sont décrites dans [Documentation d'AutoJs6 > Java Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/javaRuntime); pour plus d'informations, voir la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).

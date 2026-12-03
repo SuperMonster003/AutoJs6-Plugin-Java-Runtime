@@ -75,4 +75,4 @@ context.console().log(names.toString());
 
 前者表示本插件在插件中心被关闭, 请重新启用; 后者表示本插件与 AutoJs6 的签名不同, 请确认两者来自同一发布来源.
 
-`context` 的全部方法见 [AutoJs6 文档 > Java 运行时 (Java Runtime)](https://docs.autojs6.com/#/javaRuntime), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).
+`context` 的全部方法见 [AutoJs6 文档 > Java 运行时 (Java Runtime)](https://supermonster003.github.io/AutoJs6-Documentation/#/javaRuntime), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).

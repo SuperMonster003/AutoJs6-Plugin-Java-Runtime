@@ -75,4 +75,4 @@ context.console().log(names.toString());
 
 前者表示本外掛在外掛中心被關閉, 請重新啟用; 後者表示本外掛與 AutoJs6 的簽章不同, 請確認兩者來自同一發布來源.
 
-`context` 的全部方法見 [AutoJs6 文件 > Java 執行階段 (Java Runtime)](https://docs.autojs6.com/#/javaRuntime), 其他資訊見 [專案首頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).
+`context` 的全部方法見 [AutoJs6 文件 > Java 執行階段 (Java Runtime)](https://supermonster003.github.io/AutoJs6-Documentation/#/javaRuntime), 其他資訊見 [專案首頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).

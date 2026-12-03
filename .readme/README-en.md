@@ -231,7 +231,7 @@ The [original artwork](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Ru
 
 ******
 
-- AutoJs6 documentation: https://docs.autojs6.com
+- AutoJs6 documentation: https://supermonster003.github.io/AutoJs6-Documentation
 - AutoJs6 project home: https://github.com/SuperMonster003/AutoJs6
 - Sister plugin Kotlin Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime
 - Eclipse JDT Core (ECJ) project: https://github.com/eclipse-jdt/eclipse.jdt.core

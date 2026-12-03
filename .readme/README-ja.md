@@ -231,7 +231,7 @@ app/src/main/res/values*/strings.xml
 
 ******
 
-- AutoJs6 ドキュメント: https://docs.autojs6.com
+- AutoJs6 ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - AutoJs6 プロジェクトホーム: https://github.com/SuperMonster003/AutoJs6
 - 姉妹プラグイン Kotlin Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime
 - Eclipse JDT Core (ECJ) プロジェクト: https://github.com/eclipse-jdt/eclipse.jdt.core

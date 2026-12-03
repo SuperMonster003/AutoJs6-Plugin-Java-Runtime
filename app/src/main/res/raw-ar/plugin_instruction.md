@@ -75,4 +75,4 @@ context.console().log(names.toString());
 
 الأول يعني أن هذه الإضافة متوقفة في مركز الإضافات, فأعد تفعيلها. والثاني يعني أن توقيعي هذه الإضافة و AutoJs6 مختلفان, فتأكد من أنهما من مصدر الإصدار نفسه.
 
-جميع دوال `context` في [وثائق AutoJs6 > Java Runtime](https://docs.autojs6.com/#/javaRuntime), ومعلومات أخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).
+جميع دوال `context` في [وثائق AutoJs6 > Java Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/javaRuntime), ومعلومات أخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime).

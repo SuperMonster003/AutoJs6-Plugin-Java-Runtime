@@ -75,4 +75,4 @@ context.console().log(names.toString());
 
 前者は本プラグインがプラグインセンターでオフになっていることを示すので, 再び有効にしてください. 後者は本プラグインと AutoJs6 の署名が異なることを示すので, 両者が同じ配布元から入手したものか確認してください.
 
-`context` のすべてのメソッドは [AutoJs6 ドキュメント > Java Runtime](https://docs.autojs6.com/#/javaRuntime) を, その他の情報は [プロジェクトページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime) を参照してください.
+`context` のすべてのメソッドは [AutoJs6 ドキュメント > Java Runtime](https://supermonster003.github.io/AutoJs6-Documentation/#/javaRuntime) を, その他の情報は [プロジェクトページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime) を参照してください.

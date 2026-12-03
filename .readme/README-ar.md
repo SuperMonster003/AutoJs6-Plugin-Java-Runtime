@@ -231,7 +231,7 @@ app/src/main/res/values*/strings.xml
 
 ******
 
-- وثائق AutoJs6: https://docs.autojs6.com
+- وثائق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - الصفحة الرئيسية لمشروع AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - الإضافة الشقيقة Kotlin Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime
 - مشروع Eclipse JDT Core (ECJ): https://github.com/eclipse-jdt/eclipse.jdt.core

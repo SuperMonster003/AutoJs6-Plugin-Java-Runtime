@@ -231,7 +231,7 @@ Le [dessin original](https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runt
 
 ******
 
-- Documentation AutoJs6: https://docs.autojs6.com
+- Documentation AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Page du projet AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - Plugin jumeau Kotlin Runtime: https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime
 - Projet Eclipse JDT Core (ECJ): https://github.com/eclipse-jdt/eclipse.jdt.core
